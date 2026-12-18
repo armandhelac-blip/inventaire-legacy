@@ -2,6 +2,7 @@
 
 ## Ce que j'ai fait
 - Issue #4 : CHANGELOG.md de la version 1.0.0 (commit bc888d7, PR #11). Chaque ligne renvoie à son issue et à sa PR.
+- Issue #4 : tag annoté v1.0.0 sur le commit 0c39d2a (git cat-file -t v1.0.0 affiche « tag ») et release v1.0.0, avec des notes de version écrites pour le client.
 - Issue #12 : deux défauts ajoutés dans AUDIT.md, l'absence de tests et les prix en double (commit 9d7b1d2, PR #14).
 
 ## Mes reviews
