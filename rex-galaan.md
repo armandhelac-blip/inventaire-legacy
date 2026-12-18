@@ -8,6 +8,7 @@
 ## Mes reviews
 - PR #8 : vérifié en local que la branche compile et que le .gitignore couvre target/, *.class et *.bak. Commentaire sur notes.txt, ligne 1 : les tests notés dans ce fichier n'étaient dans aucune issue. Ça a donné l'issue #12.
 - PR #9 : commentaire sur src/Panier.java, ligne 9 : le return est indenté avec une tabulation, pas avec des espaces.
+- PR #13 : commentaire sur AUDIT.md, ligne 19 : le paragraphe « Si le dépôt avait déjà été public » avait été supprimé, et les points faisaient doublon avec ma PR #14. J'ai demandé des changements.
 
 ## Ce qui a coincé
 - gh et javac n'étaient pas installés sur mon PC : je les ai installés avec winget.
