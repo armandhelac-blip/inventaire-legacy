@@ -10,6 +10,11 @@
 8. Branches arrondi et nouvelle-tva : elles modifient la même ligne. On demande au prof laquelle garder et on fusionne par PR.
 9. Pas de README, CONTRIBUTING, LICENSE ni .gitignore : on les ajoute.
 10. Aucune version : on fait un CHANGELOG et un tag v1.0.0.
+11. Aucun test (src/) : rien ne vérifie le calcul du panier ou du stock. Si on change le taux de TVA ou l'arrondi, on ne voit pas si on a cassé quelque chose. C'était déjà noté dans notes.txt. On le prévoit après la 1.0.0.
+12. Prix en double (src/Panier.java, totalTtc) : un double ne garde pas les centimes exacts. Avant l'arrondi, le programme affichait 18.599999999999998 au lieu de 18.6. L'arrondi (#2) corrige l'affichage, mais plus tard il faudra passer à BigDecimal.
+
 
 ## Si le dépôt avait déjà été public
+
 Il aurait fallu en plus changer la clé direct chez le fournisseur, parce qu'elle a pu être copiée. Puis réécrire l'historique, faire un push --force et dire à tout le monde de re-cloner.
+
