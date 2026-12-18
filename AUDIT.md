@@ -9,7 +9,14 @@
 7. Branche test-marc : branche morte avec juste "// essai". On vérifie et on la supprime.
 8. Branches arrondi et nouvelle-tva : elles modifient la même ligne. On demande au prof laquelle garder et on fusionne par PR.
 9. Pas de README, CONTRIBUTING, LICENSE ni .gitignore : on les ajoute.
-10. Aucune version : on fait un CHANGELOG et un tag v1.0.0.
 
-## Si le dépôt avait déjà été public
-Il aurait fallu en plus changer la clé direct chez le fournisseur, parce qu'elle a pu être copiée. Puis réécrire l'historique, faire un push --force et dire à tout le monde de re-cloner.
+10\. Aucune version : on fait un CHANGELOG et un tag v1.0.0.
+
+11\. Prix stockés dans un double (src/Panier.java) : un double calcule des décimales approximatives (0.1 + 0.2 ne fait pas exactement 0.3), ce qui est dangereux pour de l'argent. On passerait à BigDecimal ou à des centimes entiers, dans une tâche à part.
+
+12\. Aucun test ni vérification automatique : rien ne vérifie que le total TTC est juste, et le projet n'est compilé qu'à la main avec javac. Le comportement a déjà changé avec le conflit de TVA sans qu'aucun contrôle ne le signale. On ajouterait un petit test et une GitHub Action qui compile et lance ce test.
+
+\# Si le dépôt avait déjà été public
+
+
+
