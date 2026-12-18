@@ -12,6 +12,7 @@
 10. Aucune version : on fait un CHANGELOG et un tag v1.0.0.
 11. Aucun test (src/) : rien ne vérifie le calcul du panier ou du stock. Si on change le taux de TVA ou l'arrondi, on ne voit pas si on a cassé quelque chose. C'était déjà noté dans notes.txt. On le prévoit après la 1.0.0.
 12. Prix en double (src/Panier.java, totalTtc) : un double ne garde pas les centimes exacts. Avant l'arrondi, le programme affichait 18.599999999999998 au lieu de 18.6. L'arrondi (#2) corrige l'affichage, mais plus tard il faudra passer à BigDecimal.
+13. Taux de TVA écrit en dur (src/Panier.java, totalTtc) : le 1.20 est directement dans le calcul. Si le taux change, il faut modifier le code à la main. On le mettrait dans une constante nommée.
 
 
 ## Si le dépôt avait déjà été public
